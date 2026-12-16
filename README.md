@@ -1,4 +1,6 @@
 # TeachHub Lagos – A Centralised Digital Resource Platform for Educators
+<img width="1024" height="596" alt="image" src="https://github.com/user-attachments/assets/06d7429b-358a-4e27-9ba8-5e71757a7ffe" />
+
 
 ## Project Overview
 
@@ -170,9 +172,6 @@ Screenshots of the platform will be added to the `screenshots/` directory to dem
 
 
 ---
-
-## Repository Purpose
-
 This repository presents the Business Analysis documentation and my contribution to the TeachHub Lagos project. It is intended as a professional portfolio case study and does not contain the private application's source code.
 
 **Project:** TeachHub Lagos  
