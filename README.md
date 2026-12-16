@@ -166,6 +166,8 @@ Potential areas for further development include:
 
 Screenshots of the platform will be added to the `screenshots/` directory to demonstrate the implemented features and user interface.
 1.<img width="1295" height="606" alt="image" src="https://github.com/user-attachments/assets/d6bae006-ac24-463f-be87-6c3376e6285b" />
+2.<img width="884" height="404" alt="image" src="https://github.com/user-attachments/assets/6c2574fc-08c0-421e-8f6c-58daca28813a" />
+
 
 ---
 
